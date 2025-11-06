@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Nome do aplicativo -->
+    <string name="app_name">Moov Grupo 4</string>
+
+    <!-- Textos genéricos -->
+    <string name="login">Entrar</string>
+    <string name="register">Registar</string>
+    <string name="forgot_password">Esqueceste a palavra-passe?</string>
+    <string name="email">E-mail</string>
+    <string name="password">Palavra-passe</string>
+    <string name="name">Nome</string>
+    <string name="gender">Sexo</string>
+    <string name="age">Idade</string>
+    <string name="height">Altura (cm)</string>
+    <string name="weight">Peso (kg)</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+
+    <!-- Mensagens -->
+    <string name="welcome">Bem-vindo(a)</string>
+    <string name="error_login">E-mail ou palavra-passe incorretos.</string>
+    <string name="fill_fields">Preenche todos os campos.</string>
+
+    <!-- Menu lateral -->
+    <string name="menu_dashboard">Dashboard</string>
+    <string name="menu_history">Histórico</string>
+    <string name="menu_workout">Treino</string>
+    <string name="menu_profile">Perfil</string>
+    <string name="menu_logout">Sair</string>
+
+</resources>

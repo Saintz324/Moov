@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="match_parent"
+    android:layout_weight="1"
+    android:gravity="center">
+
+    <!-- Círculo decorativo -->
+    <View
+        android:id="@+id/circleBg"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:background="@drawable/bg_circle_white"
+        android:visibility="gone" />
+
+    <!-- Ícone do Perfil (será substituído pela foto do user via Glide) -->
+    <ImageView
+        android:id="@+id/iconProfile"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_gravity="center"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_user"
+        android:background="@drawable/bg_avatar_circle"
+        android:clipToOutline="true" />
+
+    <!-- Rótulo abaixo -->
+    <TextView
+        android:id="@+id/label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Perfil"
+        android:textSize="11sp"
+        android:textColor="#FFFFFF"
+        android:layout_gravity="center|bottom"
+        android:layout_marginBottom="6dp" />
+
+</FrameLayout>

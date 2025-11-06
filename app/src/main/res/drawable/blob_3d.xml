@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <group>
+        <!-- Base lilás -->
+        <path
+            android:fillColor="#C7B1FF"
+            android:pathData="M100,20 C140,20 180,60 180,100 C180,140 140,180 100,180 C60,180 20,140 20,100 C20,60 60,20 100,20Z" />
+        <!-- Reflexo claro -->
+        <path
+            android:fillColor="#E9E1FF"
+            android:pathData="M120,40 C150,60 160,100 140,130 C130,145 100,155 80,145 C65,135 60,100 70,75 C80,55 100,35 120,40Z"
+            android:fillAlpha="0.6"/>
+        <!-- Detalhe sombra -->
+        <path
+            android:fillColor="#A691E0"
+            android:pathData="M130,150 C150,140 165,120 160,95 C155,75 130,60 110,65 C90,70 75,90 80,110 C85,135 105,160 130,150Z"
+            android:fillAlpha="0.7"/>
+        <!-- Bola amarela decorativa -->
+        <path
+            android:fillColor="#FFCC4D"
+            android:pathData="M150,90 A20,20 0 1,0 190,90 A20,20 0 1,0 150,90Z" />
+    </group>
+</vector>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "153015141583",
+    "project_id": "moovgrupo4",
+    "storage_bucket": "moovgrupo4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:153015141583:android:a95de7c63bda818c9223ba",
+        "android_client_info": {
+          "package_name": "com.example.moov_grupo4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpyhzJPNS7HBZkr_ZUOXhopKU9FvVJiik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

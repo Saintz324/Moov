@@ -1,0 +1,13 @@
+<resources>
+    <!-- Tema principal -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/black</item>
+        <item name="android:navigationBarColor">@color/black</item>
+    </style>
+
+    <!-- Texto pequeno para navbar -->
+    <style name="NavTextSmall">
+        <item name="android:textSize">9sp</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+</resources>

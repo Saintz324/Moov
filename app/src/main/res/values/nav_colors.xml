@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Cores dos ícones -->
+    <color name="nav_icon_inactive">#BDBDBD</color>
+    <color name="nav_icon_active">#FFFFFF</color>
+
+    <!-- Cores do texto -->
+    <color name="nav_text_inactive">#9E9E9E</color>
+    <color name="nav_text_active">#FFFFFF</color>
+
+</resources>
